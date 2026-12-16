@@ -2,7 +2,11 @@
 
 Can a 1.5B model, fine-tuned with LoRA on a laptop, write SQL for one database well enough to be useful? I fine-tuned **Qwen2.5-Coder-1.5B-Instruct (4-bit)** with [MLX](https://github.com/ml-explore/mlx-lm) on a MacBook and tested it on the frozen questions of my earlier project, [oulad-text-to-sql](https://github.com/SETOsfk/oulad-text-to-sql) (Gemini). Everything runs locally.
 
+**Who it is for:** teams whose data cannot leave the building. The question is how far a small model, trained in two hours on a laptop, gets on one database.
+
 ## Results
+
+![Hold-out accuracy with table definitions only](docs/holdout.png)
 
 Strict execution accuracy: the query's result must equal the result of a hand-written gold query. `ddl` = the model sees only the table definitions; `dict` = plus my data dictionary.
 
