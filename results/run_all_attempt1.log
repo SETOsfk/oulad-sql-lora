@@ -1,0 +1,26 @@
+1136 pairs kept; {'same_sql_as_eval': 2, 'question_too_close': 13, 'sql_error': 0, 'empty_result': 279}
+Loading pretrained model
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 9 files:  11%|█         | 1/9 [00:00<00:03,  2.43it/s]Fetching 9 files:  44%|████▍     | 4/9 [00:00<00:00,  9.10it/s]Fetching 9 files:  78%|███████▊  | 7/9 [00:00<00:00, 11.33it/s]Fetching 9 files: 100%|██████████| 9/9 [00:16<00:00,  2.80s/it]Fetching 9 files: 100%|██████████| 9/9 [00:16<00:00,  1.89s/it]
+Loading datasets
+Training
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m   [1mmlx-community/Qwen2.5-Coder-1.5B-Instruct-4bit[0m                                                    [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mdata[0m                                                                                              [34m│[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m4 · 600[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m2,048[0m                                                                                             [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.342% (5.276M/1543.714M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m   1[0m    [1;35mval[0m [1m1.330[0m    [38;5;244m103.48s[0m
+  [38;5;244m  10[0m    [1;32m0.509 ▼[0m    [1m   17[0m    [38;5;244m  1.4k[0m
+  [38;5;244m  20[0m    [1;32m0.286 ▼[0m    [1m   17[0m    [38;5;244m  2.9k[0m
+  [38;5;244m  30[0m    [1;33m0.358 ▲[0m    [1m   17[0m    [38;5;244m  4.4k[0m
+  [38;5;244m  40[0m    [1;32m0.198 ▼[0m    [1m   15[0m    [38;5;244m  5.8k[0m
+  [38;5;244m  50[0m    [1;32m0.188 ▼[0m    [1m   18[0m    [38;5;244m  7.5k[0m
+  [38;5;244m  60[0m    [1;32m0.151 ▼[0m    [1m   17[0m    [38;5;244m  8.9k[0m
+  [38;5;244m  70[0m    [1;32m0.126 ▼[0m    [1m   17[0m    [38;5;244m 10.4k[0m
+  [38;5;244m  80[0m    [1;32m0.087 ▼[0m    [1m   17[0m    [38;5;244m 11.9k[0m
+  [38;5;244m  90[0m    [1;32m0.074 ▼[0m    [1m   16[0m    [38;5;244m 13.4k[0m

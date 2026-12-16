@@ -1,0 +1,5 @@
+data/oulad.db
+data/archive/
+adapters/
+.venv/
+__pycache__/

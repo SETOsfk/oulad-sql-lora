@@ -1,0 +1,858 @@
+Loading pretrained model
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 2256.22it/s]
+Loading datasets
+Training
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m   [1mmlx-community/Qwen2.5-Coder-1.5B-Instruct-4bit[0m                                                    [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mdata[0m                                                                                              [34m│[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m4 · 600[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m2,048[0m                                                                                             [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.342% (5.276M/1543.714M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m   1[0m    [1;35mval[0m [1m1.330[0m    [38;5;244m102.18s[0m
+  [38;5;244m  10[0m    [1;32m0.509 ▼[0m    [1m   18[0m    [38;5;244m  1.4k[0m
+  [38;5;244m  20[0m    [1;32m0.286 ▼[0m    [1m   18[0m    [38;5;244m  2.9k[0m
+  [38;5;244m  30[0m    [1;33m0.358 ▲[0m    [1m   18[0m    [38;5;244m  4.4k[0m
+  [38;5;244m  40[0m    [1;32m0.198 ▼[0m    [1m   16[0m    [38;5;244m  5.8k[0m
+  [38;5;244m  50[0m    [1;32m0.188 ▼[0m    [1m   19[0m    [38;5;244m  7.5k[0m
+  [38;5;244m  60[0m    [1;32m0.151 ▼[0m    [1m   17[0m    [38;5;244m  8.9k[0m
+  [38;5;244m  70[0m    [1;32m0.126 ▼[0m    [1m   17[0m    [38;5;244m 10.4k[0m
+  [38;5;244m  80[0m    [1;32m0.087 ▼[0m    [1m   16[0m    [38;5;244m 11.9k[0m
+  [38;5;244m  90[0m    [1;32m0.074 ▼[0m    [1m   16[0m    [38;5;244m 13.4k[0m
+  [38;5;244m 100[0m    [1;35mval[0m [1m0.041[0m    [38;5;244m127.95s[0m
+  [38;5;244m 100[0m    [1;32m0.032 ▼[0m    [1m   15[0m    [38;5;244m 14.8k[0m
+  [38;5;244m 110[0m    [1;32m0.026 ▼[0m    [1m   17[0m    [38;5;244m 16.4k[0m
+  [38;5;244m 120[0m    [1;33m0.063 ▲[0m    [1m   16[0m    [38;5;244m 17.9k[0m
+  [38;5;244m 130[0m    [1;32m0.061 ▼[0m    [1m   17[0m    [38;5;244m 19.5k[0m
+  [38;5;244m 140[0m    [1;33m0.075 ▲[0m    [1m   15[0m    [38;5;244m 20.9k[0m
+  [38;5;244m 150[0m    [1;32m0.063 ▼[0m    [1m   17[0m    [38;5;244m 22.4k[0m
+  [38;5;244m 160[0m    [1;32m0.049 ▼[0m    [1m   17[0m    [38;5;244m 24.0k[0m
+  [38;5;244m 170[0m    [1;32m0.026 ▼[0m    [1m   17[0m    [38;5;244m 25.6k[0m
+  [38;5;244m 180[0m    [1;32m0.023 ▼[0m    [1m   16[0m    [38;5;244m 27.1k[0m
+  [38;5;244m 190[0m    [1;32m0.022 ▼[0m    [1m   16[0m    [38;5;244m 28.6k[0m
+  [38;5;244m 200[0m    [1;35mval[0m [1m0.022[0m    [38;5;244m128.32s[0m
+  [38;5;244m 200[0m    [1;33m0.024 ▲[0m    [1m   17[0m    [38;5;244m 30.2k[0m
+  [1;32msave[0m  [38;5;244m0000200_adapters.safetensors[0m
+  [38;5;244m 210[0m    [1;33m0.028 ▲[0m    [1m   15[0m    [38;5;244m 31.6k[0m
+  [38;5;244m 220[0m    [1;33m0.028 ▲[0m    [1m   16[0m    [38;5;244m 33.1k[0m
+  [38;5;244m 230[0m    [1;32m0.017 ▼[0m    [1m   16[0m    [38;5;244m 34.7k[0m
+  [38;5;244m 240[0m    [1;32m0.015 ▼[0m    [1m   15[0m    [38;5;244m 36.0k[0m
+  [38;5;244m 250[0m    [1;32m0.014 ▼[0m    [1m   16[0m    [38;5;244m 37.5k[0m
+  [38;5;244m 260[0m    [1;32m0.004 ▼[0m    [1m   16[0m    [38;5;244m 39.0k[0m
+  [38;5;244m 270[0m    [1;32m0.003 ▼[0m    [1m   15[0m    [38;5;244m 40.4k[0m
+  [38;5;244m 280[0m    [1;33m0.005 ▲[0m    [1m   17[0m    [38;5;244m 42.1k[0m
+  [38;5;244m 290[0m    [1;32m0.002 ▼[0m    [1m   16[0m    [38;5;244m 43.6k[0m
+  [38;5;244m 300[0m    [1;35mval[0m [1m0.002[0m    [38;5;244m129.55s[0m
+  [38;5;244m 300[0m    [1;33m0.004 ▲[0m    [1m   16[0m    [38;5;244m 45.1k[0m
+  [38;5;244m 310[0m    [1;32m0.002 ▼[0m    [1m   15[0m    [38;5;244m 46.6k[0m
+  [38;5;244m 320[0m    [1;32m0.001 ▼[0m    [1m   16[0m    [38;5;244m 48.2k[0m
+  [38;5;244m 330[0m    [1;32m0.001 ▼[0m    [1m   17[0m    [38;5;244m 49.7k[0m
+  [38;5;244m 340[0m    [1;32m0.000 ▼[0m    [1m   16[0m    [38;5;244m 51.3k[0m
+  [38;5;244m 350[0m    [1;32m0.000 ▼[0m    [1m   16[0m    [38;5;244m 52.8k[0m
+  [38;5;244m 360[0m    [1;33m0.000 ▲[0m    [1m   14[0m    [38;5;244m 54.1k[0m
+  [38;5;244m 370[0m    [1;32m0.000 ▼[0m    [1m   15[0m    [38;5;244m 55.6k[0m
+  [38;5;244m 380[0m    [1;33m0.005 ▲[0m    [1m   16[0m    [38;5;244m 57.2k[0m
+  [38;5;244m 390[0m    [1;32m0.000 ▼[0m    [1m   16[0m    [38;5;244m 58.7k[0m
+  [38;5;244m 400[0m    [1;35mval[0m [1m0.004[0m    [38;5;244m144.65s[0m
+  [38;5;244m 400[0m    [1;33m0.003 ▲[0m    [1m   14[0m    [38;5;244m 60.1k[0m
+  [1;32msave[0m  [38;5;244m0000400_adapters.safetensors[0m
+  [38;5;244m 410[0m    [1;32m0.001 ▼[0m    [1m   14[0m    [38;5;244m 61.5k[0m
+  [38;5;244m 420[0m    [1;32m0.000 ▼[0m    [1m   15[0m    [38;5;244m 62.8k[0m
+  [38;5;244m 430[0m    [1;33m0.000 ▲[0m    [1m   15[0m    [38;5;244m 64.3k[0m
+  [38;5;244m 440[0m    [1;32m0.000 ▼[0m    [1m   17[0m    [38;5;244m 65.9k[0m
+  [38;5;244m 450[0m    [1;32m0.000 ▼[0m    [1m   17[0m    [38;5;244m 67.6k[0m
+  [38;5;244m 460[0m    [1;33m0.000 ▲[0m    [1m   15[0m    [38;5;244m 69.0k[0m
+  [38;5;244m 470[0m    [1;33m0.001 ▲[0m    [1m   16[0m    [38;5;244m 70.4k[0m
+  [38;5;244m 480[0m    [1;32m0.000 ▼[0m    [1m   16[0m    [38;5;244m 71.9k[0m
+  [38;5;244m 490[0m    [1;32m0.000 ▼[0m    [1m   15[0m    [38;5;244m 73.5k[0m
+  [38;5;244m 500[0m    [1;35mval[0m [1m0.005[0m    [38;5;244m182.37s[0m
+  [38;5;244m 500[0m    [1;33m0.011 ▲[0m    [1m   11[0m    [38;5;244m 75.0k[0m
+  [38;5;244m 510[0m    [1;32m0.001 ▼[0m    [1m   15[0m    [38;5;244m 76.6k[0m
+  [38;5;244m 520[0m    [1;32m0.000 ▼[0m    [1m   16[0m    [38;5;244m 78.2k[0m
+  [38;5;244m 530[0m    [1;33m0.003 ▲[0m    [1m   16[0m    [38;5;244m 79.9k[0m
+  [38;5;244m 540[0m    [1;32m0.000 ▼[0m    [1m   13[0m    [38;5;244m 81.4k[0m
+  [38;5;244m 550[0m    [1;33m0.005 ▲[0m    [1m   15[0m    [38;5;244m 83.1k[0m
+  [38;5;244m 560[0m    [1;33m0.006 ▲[0m    [1m   13[0m    [38;5;244m 84.6k[0m
+  [38;5;244m 570[0m    [1;32m0.005 ▼[0m    [1m   13[0m    [38;5;244m 85.9k[0m
+  [38;5;244m 580[0m    [1;33m0.007 ▲[0m    [1m   15[0m    [38;5;244m 87.5k[0m
+  [38;5;244m 590[0m    [1;32m0.004 ▼[0m    [1m   14[0m    [38;5;244m 88.9k[0m
+  [38;5;244m 600[0m    [1;35mval[0m [1m0.004[0m    [38;5;244m139.10s[0m
+  [38;5;244m 600[0m    [1;32m0.001 ▼[0m    [1m   14[0m    [38;5;244m 90.4k[0m
+  [1;32msave[0m  [38;5;244m0000600_adapters.safetensors[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  600[0m[38;5;244m/600[0m
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1558.45it/s]
+q01 OK  How many distinct students appear in the dataset?
+q02 OK  How many course presentations are there?
+q03 ERR How many enrolments ended with a Distinction?
+q04 ERR How many enrolments belong to female students?
+q05 OK  What are the distinct assessment types?
+q06 OK  What is the average length of a course presentation in days?
+q07 ERR How many enrolments are there in each region, from most to f
+q08 BAD How many enrolments are by students with a disability?
+q09 OK  Which age band has the most enrolments?
+q10 OK  What is the average assessment score across all submissions?
+q11 BAD How many VLE materials are forums?
+q12 OK  What is the largest number of clicks recorded for one studen
+q13 OK  How many enrolments have no IMD band recorded?
+q14 ERR How many enrolments are by students who attempted the module
+q15 OK  How many Exam assessments exist?
+q16 BAD How many enrolments does each module have, from most to fewe
+q17 ERR What is the pass rate (Pass or Distinction, in percent, one 
+q18 BAD What is the withdrawal rate (percent, one decimal) for each 
+q19 ERR What is the average number of studied credits for each level
+q20 BAD How many enrolments unregistered, per module?
+q21 ERR What is the average score on TMA assessments?
+q22 ERR What is the average Exam score for each module?
+q23 BAD Which course presentation has the most assessments?
+q24 ERR How many submissions were handed in after the assessment due
+q25 ERR How many distinct students submitted at least one assessment
+q26 ERR Which five VLE activity types received the most clicks in to
+q27 ERR How many banked submissions are there per module?
+q28 BAD How many Withdrawn enrolments have a postgraduate qualificat
+q29 OK  How many enrolments are in the 10-20% IMD band?
+q30 BAD How many distinct students ever withdrew?
+q31 ERR How many enrolments registered after the course had already 
+q32 ERR What is the average registration day for each final result?
+q33 ERR How many enrolments are there for each combination of age ba
+q34 BAD Which three regions with at least 1000 enrolments have the h
+q35 BAD Which module has the highest average number of studied credi
+q36 BAD Which course presentations have no CMA assessment?
+q37 BAD How many quiz materials does each module have?
+q38 ERR How many enrolments by students with a disability ended with
+q39 ERR What is the average assessment score for each final result?
+q40 BAD What is the average total number of clicks per student in mo
+q41 BAD How many withdrawn enrolments never submitted any assessment
+q42 BAD What is the pass rate (Pass or Distinction, percent, one dec
+q43 OK  Who are the five students with the most total clicks in modu
+q44 BAD What is the average TMA score for each module among students
+q45 BAD How many distinct students used forum materials in module DD
+q46 ERR In presentation 2014J, what is the average total number of c
+q47 OK  How many distinct students scored 90 or more in an Exam?
+q48 ERR For each module, what percentage of enrolments unregistered 
+q49 ERR Which modules have a higher average CMA score than TMA score
+q50 OK  How many enrolments belong to students who enrolled in more 
+q51 ERR How many distinct students ever scored exactly 100 on an ass
+q52 ERR Which modules have more than 1000 withdrawn enrolments?
+q53 ERR What is the late-submission rate (percent, one decimal) for 
+q54 BAD In presentation 2014J, which VLE activity type had the most 
+q55 ERR What is the pass rate (Pass or Distinction, percent, one dec
+q56 BAD How many enrolments failed the Exam (score below 40) but sti
+q57 BAD In module BBB, presentation 2013J, how many students submitt
+q58 OK  What is the total number of clicks recorded in the dataset?
+q59 BAD How many enrolments did each presentation of module DDD have
+q60 BAD For each module, which individual assessment (by id_assessme
+
+## dev · ddl · coder15b_base
+
+- Soru: 60
+- Execution accuracy (katı): 23.3%
+- Execution accuracy (ek kolon toleranslı, post-hoc): 23.3%
+- Çalışan sorgu oranı: 60.0%
+- Uydurma tablo/kolon oranı: 38.3%
+- Ortalama deneme: 1.00
+- Lint uyarısı alan soru: 0
+- Gereksiz netleştirme sorusu: 0/60
+
+| Kırılım | n | EX |
+|---|---|---|
+| zorluk: easy | 16 | 62.5% |
+| zorluk: hard | 20 | 15.0% |
+| zorluk: medium | 24 | 4.2% |
+| join sayısı: 0 | 41 | 31.7% |
+| join sayısı: 1 | 14 | 7.1% |
+| join sayısı: 2 | 5 | 0.0% |
+| etiket: 3table_composite | 3 | 0.0% |
+| etiket: distinct_id | 3 | 66.7% |
+local calls: 60, mean 1.51 s/call
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1434.22it/s]
+q01 BAD How many distinct students appear in the dataset?
+q02 OK  How many course presentations are there?
+q03 ERR How many enrolments ended with a Distinction?
+q04 OK  How many enrolments belong to female students?
+q05 BAD What are the distinct assessment types?
+q06 ERR What is the average length of a course presentation in days?
+q07 BAD How many enrolments are there in each region, from most to f
+q08 OK  How many enrolments are by students with a disability?
+q09 OK  Which age band has the most enrolments?
+q10 BAD What is the average assessment score across all submissions?
+q11 BAD How many VLE materials are forums?
+q12 BAD What is the largest number of clicks recorded for one studen
+q13 OK  How many enrolments have no IMD band recorded?
+q14 BAD How many enrolments are by students who attempted the module
+q15 BAD How many Exam assessments exist?
+q16 BAD How many enrolments does each module have, from most to fewe
+q17 OK  What is the pass rate (Pass or Distinction, in percent, one 
+q18 BAD What is the withdrawal rate (percent, one decimal) for each 
+q19 BAD What is the average number of studied credits for each level
+q20 BAD How many enrolments unregistered, per module?
+q21 OK  What is the average score on TMA assessments?
+q22 BAD What is the average Exam score for each module?
+q23 ERR Which course presentation has the most assessments?
+q24 BAD How many submissions were handed in after the assessment due
+q25 BAD How many distinct students submitted at least one assessment
+q26 ERR Which five VLE activity types received the most clicks in to
+q27 BAD How many banked submissions are there per module?
+q28 OK  How many Withdrawn enrolments have a postgraduate qualificat
+q29 BAD How many enrolments are in the 10-20% IMD band?
+q30 BAD How many distinct students ever withdrew?
+q31 BAD How many enrolments registered after the course had already 
+q32 ERR What is the average registration day for each final result?
+q33 BAD How many enrolments are there for each combination of age ba
+q34 BAD Which three regions with at least 1000 enrolments have the h
+q35 OK  Which module has the highest average number of studied credi
+q36 ERR Which course presentations have no CMA assessment?
+q37 OK  How many quiz materials does each module have?
+q38 OK  How many enrolments by students with a disability ended with
+q39 BAD What is the average assessment score for each final result?
+q40 BAD What is the average total number of clicks per student in mo
+q41 BAD How many withdrawn enrolments never submitted any assessment
+q42 OK  What is the pass rate (Pass or Distinction, percent, one dec
+q43 BAD Who are the five students with the most total clicks in modu
+q44 ERR What is the average TMA score for each module among students
+q45 ERR How many distinct students used forum materials in module DD
+q46 ERR In presentation 2014J, what is the average total number of c
+q47 BAD How many distinct students scored 90 or more in an Exam?
+q48 ERR For each module, what percentage of enrolments unregistered 
+q49 BAD Which modules have a higher average CMA score than TMA score
+q50 BAD How many enrolments belong to students who enrolled in more 
+q51 BAD How many distinct students ever scored exactly 100 on an ass
+q52 BAD Which modules have more than 1000 withdrawn enrolments?
+q53 ERR What is the late-submission rate (percent, one decimal) for 
+q54 BAD In presentation 2014J, which VLE activity type had the most 
+q55 BAD What is the pass rate (Pass or Distinction, percent, one dec
+q56 ERR How many enrolments failed the Exam (score below 40) but sti
+q57 BAD In module BBB, presentation 2013J, how many students submitt
+q58 OK  What is the total number of clicks recorded in the dataset?
+q59 BAD How many enrolments did each presentation of module DDD have
+q60 ERR For each module, which individual assessment (by id_assessme
+
+## dev · ddl · coder15b_lora
+
+- Soru: 60
+- Execution accuracy (katı): 21.7%
+- Execution accuracy (ek kolon toleranslı, post-hoc): 21.7%
+- Çalışan sorgu oranı: 78.3%
+- Uydurma tablo/kolon oranı: 18.3%
+- Ortalama deneme: 1.00
+- Lint uyarısı alan soru: 0
+- Gereksiz netleştirme sorusu: 0/60
+
+| Kırılım | n | EX |
+|---|---|---|
+| zorluk: easy | 16 | 37.5% |
+| zorluk: hard | 20 | 5.0% |
+| zorluk: medium | 24 | 25.0% |
+| join sayısı: 0 | 41 | 29.3% |
+| join sayısı: 1 | 14 | 7.1% |
+| join sayısı: 2 | 5 | 0.0% |
+| etiket: 3table_composite | 3 | 0.0% |
+| etiket: distinct_id | 3 | 0.0% |
+local calls: 60, mean 1.40 s/call
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 1413, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1409, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1455, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1404, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1164, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1108, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1074, in connect
+    self.sock = self._create_connection(
+                ~~~~~~~~~~~~~~~~~~~~~~~^
+        (self.host,self.port), self.timeout, self.source_address)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 887, in create_connection
+    raise exceptions[0]
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 872, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 61] Connection refused
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/seto/Desktop/Sertan/Sertan_Safak_CV/İş-CV/Projeler/oulad-sql-lora/eval_local.py", line 45, in <module>
+    evaluate.main()
+    ~~~~~~~~~~~~~^^
+  File "/Users/seto/Desktop/Sertan/Sertan_Safak_CV/İş-CV/Projeler/oulad-sql-lora/evaluate.py", line 78, in main
+    out = agent.answer(con, q["question"], llm, system, c.get("retries", 0), cols)
+  File "/Users/seto/Desktop/Sertan/Sertan_Safak_CV/İş-CV/Projeler/oulad-sql-lora/agent.py", line 123, in answer
+    text = llm(system, f"Question: {question}")
+  File "/Users/seto/Desktop/Sertan/Sertan_Safak_CV/İş-CV/Projeler/oulad-sql-lora/eval_local.py", line 40, in timed
+    t0 = time.time(); out = base(system, prompt)
+                            ~~~~^^^^^^^^^^^^^^^^
+  File "/Users/seto/Desktop/Sertan/Sertan_Safak_CV/İş-CV/Projeler/oulad-sql-lora/eval_local.py", line 27, in llm
+    return json.loads(urllib.request.urlopen(req, timeout=600).read())["message"]["content"]
+                      ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 489, in open
+    response = self._open(req, data)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 1442, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 1416, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 61] Connection refused>
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1471.57it/s]
+q01 OK  How many distinct students appear in the dataset?
+q02 OK  How many course presentations are there?
+q03 ERR How many enrolments ended with a Distinction?
+q04 ERR How many enrolments belong to female students?
+q05 OK  What are the distinct assessment types?
+q06 OK  What is the average length of a course presentation in days?
+q07 ERR How many enrolments are there in each region, from most to f
+q08 OK  How many enrolments are by students with a disability?
+q09 OK  Which age band has the most enrolments?
+q10 OK  What is the average assessment score across all submissions?
+q11 ERR How many VLE materials are forums?
+q12 OK  What is the largest number of clicks recorded for one studen
+q13 OK  How many enrolments have no IMD band recorded?
+q14 ERR How many enrolments are by students who attempted the module
+q15 OK  How many Exam assessments exist?
+q16 BAD How many enrolments does each module have, from most to fewe
+q17 ERR What is the pass rate (Pass or Distinction, in percent, one 
+q18 ERR What is the withdrawal rate (percent, one decimal) for each 
+q19 ERR What is the average number of studied credits for each level
+q20 BAD How many enrolments unregistered, per module?
+q21 ERR What is the average score on TMA assessments?
+q22 ERR What is the average Exam score for each module?
+q23 BAD Which course presentation has the most assessments?
+q24 ERR How many submissions were handed in after the assessment due
+q25 BAD How many distinct students submitted at least one assessment
+q26 ERR Which five VLE activity types received the most clicks in to
+q27 ERR How many banked submissions are there per module?
+q28 OK  How many Withdrawn enrolments have a postgraduate qualificat
+q29 OK  How many enrolments are in the 10-20% IMD band?
+q30 ERR How many distinct students ever withdrew?
+q31 ERR How many enrolments registered after the course had already 
+q32 ERR What is the average registration day for each final result?
+q33 ERR How many enrolments are there for each combination of age ba
+q34 BAD Which three regions with at least 1000 enrolments have the h
+q35 OK  Which module has the highest average number of studied credi
+q36 BAD Which course presentations have no CMA assessment?
+q37 BAD How many quiz materials does each module have?
+q38 OK  How many enrolments by students with a disability ended with
+q39 ERR What is the average assessment score for each final result?
+q40 BAD What is the average total number of clicks per student in mo
+q41 ERR How many withdrawn enrolments never submitted any assessment
+q42 BAD What is the pass rate (Pass or Distinction, percent, one dec
+q43 ERR Who are the five students with the most total clicks in modu
+q44 BAD What is the average TMA score for each module among students
+q45 ERR How many distinct students used forum materials in module DD
+q46 ERR In presentation 2014J, what is the average total number of c
+q47 OK  How many distinct students scored 90 or more in an Exam?
+q48 ERR For each module, what percentage of enrolments unregistered 
+q49 ERR Which modules have a higher average CMA score than TMA score
+q50 OK  How many enrolments belong to students who enrolled in more 
+q51 ERR How many distinct students ever scored exactly 100 on an ass
+q52 ERR Which modules have more than 1000 withdrawn enrolments?
+q53 ERR What is the late-submission rate (percent, one decimal) for 
+q54 BAD In presentation 2014J, which VLE activity type had the most 
+q55 ERR What is the pass rate (Pass or Distinction, percent, one dec
+q56 BAD How many enrolments failed the Exam (score below 40) but sti
+q57 BAD In module BBB, presentation 2013J, how many students submitt
+q58 OK  What is the total number of clicks recorded in the dataset?
+q59 BAD How many enrolments did each presentation of module DDD have
+q60 ERR For each module, which individual assessment (by id_assessme
+
+## dev · dict · coder15b_base
+
+- Soru: 60
+- Execution accuracy (katı): 28.3%
+- Execution accuracy (ek kolon toleranslı, post-hoc): 28.3%
+- Çalışan sorgu oranı: 51.7%
+- Uydurma tablo/kolon oranı: 45.0%
+- Ortalama deneme: 1.00
+- Lint uyarısı alan soru: 0
+- Gereksiz netleştirme sorusu: 0/60
+
+| Kırılım | n | EX |
+|---|---|---|
+| zorluk: easy | 16 | 68.8% |
+| zorluk: hard | 20 | 10.0% |
+| zorluk: medium | 24 | 16.7% |
+| join sayısı: 0 | 41 | 39.0% |
+| join sayısı: 1 | 14 | 7.1% |
+| join sayısı: 2 | 5 | 0.0% |
+| etiket: 3table_composite | 3 | 0.0% |
+| etiket: distinct_id | 3 | 66.7% |
+local calls: 60, mean 3.69 s/call
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1204.18it/s]
+q01 BAD How many distinct students appear in the dataset?
+q02 OK  How many course presentations are there?
+q03 ERR How many enrolments ended with a Distinction?
+q04 OK  How many enrolments belong to female students?
+q05 BAD What are the distinct assessment types?
+q06 OK  What is the average length of a course presentation in days?
+q07 BAD How many enrolments are there in each region, from most to f
+q08 OK  How many enrolments are by students with a disability?
+q09 OK  Which age band has the most enrolments?
+q10 BAD What is the average assessment score across all submissions?
+q11 ERR How many VLE materials are forums?
+q12 BAD What is the largest number of clicks recorded for one studen
+q13 OK  How many enrolments have no IMD band recorded?
+q14 OK  How many enrolments are by students who attempted the module
+q15 BAD How many Exam assessments exist?
+q16 BAD How many enrolments does each module have, from most to fewe
+q17 OK  What is the pass rate (Pass or Distinction, in percent, one 
+q18 OK  What is the withdrawal rate (percent, one decimal) for each 
+q19 BAD What is the average number of studied credits for each level
+q20 ERR How many enrolments unregistered, per module?
+q21 OK  What is the average score on TMA assessments?
+q22 BAD What is the average Exam score for each module?
+q23 ERR Which course presentation has the most assessments?
+q24 BAD How many submissions were handed in after the assessment due
+q25 BAD How many distinct students submitted at least one assessment
+q26 BAD Which five VLE activity types received the most clicks in to
+q27 BAD How many banked submissions are there per module?
+q28 OK  How many Withdrawn enrolments have a postgraduate qualificat
+q29 BAD How many enrolments are in the 10-20% IMD band?
+q30 OK  How many distinct students ever withdrew?
+q31 BAD How many enrolments registered after the course had already 
+q32 ERR What is the average registration day for each final result?
+q33 BAD How many enrolments are there for each combination of age ba
+q34 BAD Which three regions with at least 1000 enrolments have the h
+q35 OK  Which module has the highest average number of studied credi
+q36 ERR Which course presentations have no CMA assessment?
+q37 ERR How many quiz materials does each module have?
+q38 OK  How many enrolments by students with a disability ended with
+q39 BAD What is the average assessment score for each final result?
+q40 BAD What is the average total number of clicks per student in mo
+q41 ERR How many withdrawn enrolments never submitted any assessment
+q42 BAD What is the pass rate (Pass or Distinction, percent, one dec
+q43 BAD Who are the five students with the most total clicks in modu
+q44 BAD What is the average TMA score for each module among students
+q45 ERR How many distinct students used forum materials in module DD
+q46 ERR In presentation 2014J, what is the average total number of c
+q47 BAD How many distinct students scored 90 or more in an Exam?
+q48 BAD For each module, what percentage of enrolments unregistered 
+q49 BAD Which modules have a higher average CMA score than TMA score
+q50 BAD How many enrolments belong to students who enrolled in more 
+q51 BAD How many distinct students ever scored exactly 100 on an ass
+q52 BAD Which modules have more than 1000 withdrawn enrolments?
+q53 ERR What is the late-submission rate (percent, one decimal) for 
+q54 BAD In presentation 2014J, which VLE activity type had the most 
+q55 BAD What is the pass rate (Pass or Distinction, percent, one dec
+q56 BAD How many enrolments failed the Exam (score below 40) but sti
+q57 BAD In module BBB, presentation 2013J, how many students submitt
+q58 OK  What is the total number of clicks recorded in the dataset?
+q59 BAD How many enrolments did each presentation of module DDD have
+q60 ERR For each module, which individual assessment (by id_assessme
+
+## dev · dict · coder15b_lora
+
+- Soru: 60
+- Execution accuracy (katı): 25.0%
+- Execution accuracy (ek kolon toleranslı, post-hoc): 25.0%
+- Çalışan sorgu oranı: 80.0%
+- Uydurma tablo/kolon oranı: 16.7%
+- Ortalama deneme: 1.00
+- Lint uyarısı alan soru: 0
+- Gereksiz netleştirme sorusu: 0/60
+
+| Kırılım | n | EX |
+|---|---|---|
+| zorluk: easy | 16 | 50.0% |
+| zorluk: hard | 20 | 0.0% |
+| zorluk: medium | 24 | 29.2% |
+| join sayısı: 0 | 41 | 34.1% |
+| join sayısı: 1 | 14 | 7.1% |
+| join sayısı: 2 | 5 | 0.0% |
+| etiket: 3table_composite | 3 | 0.0% |
+| etiket: distinct_id | 3 | 33.3% |
+local calls: 60, mean 4.15 s/call
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 1413, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1409, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1455, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1404, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1164, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1108, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1074, in connect
+    self.sock = self._create_connection(
+                ~~~~~~~~~~~~~~~~~~~~~~~^
+        (self.host,self.port), self.timeout, self.source_address)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 887, in create_connection
+    raise exceptions[0]
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 872, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 61] Connection refused
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/seto/Desktop/Sertan/Sertan_Safak_CV/İş-CV/Projeler/oulad-sql-lora/eval_local.py", line 45, in <module>
+    evaluate.main()
+    ~~~~~~~~~~~~~^^
+  File "/Users/seto/Desktop/Sertan/Sertan_Safak_CV/İş-CV/Projeler/oulad-sql-lora/evaluate.py", line 78, in main
+    out = agent.answer(con, q["question"], llm, system, c.get("retries", 0), cols)
+  File "/Users/seto/Desktop/Sertan/Sertan_Safak_CV/İş-CV/Projeler/oulad-sql-lora/agent.py", line 123, in answer
+    text = llm(system, f"Question: {question}")
+  File "/Users/seto/Desktop/Sertan/Sertan_Safak_CV/İş-CV/Projeler/oulad-sql-lora/eval_local.py", line 40, in timed
+    t0 = time.time(); out = base(system, prompt)
+                            ~~~~^^^^^^^^^^^^^^^^
+  File "/Users/seto/Desktop/Sertan/Sertan_Safak_CV/İş-CV/Projeler/oulad-sql-lora/eval_local.py", line 27, in llm
+    return json.loads(urllib.request.urlopen(req, timeout=600).read())["message"]["content"]
+                      ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 489, in open
+    response = self._open(req, data)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 1442, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 1416, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 61] Connection refused>
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1670.08it/s]
+h01 ERR How many enrolments are by students aged 55 or over?
+h02 BAD How many enrolments are by students with no formal qualifica
+h03 OK  How many computer-marked assessments (CMA) are there?
+h04 ERR How many enrolments from Wales ended in Fail?
+h05 OK  Which VLE activity type has the most materials?
+h06 BAD How many oucontent materials does each module have?
+h07 BAD How many enrolments are in the 90-100% IMD band?
+h08 ERR What is the average score of CMA submissions for each module
+h09 BAD How many enrolments are by students whose highest education 
+h10 ERR What is the average assessment score of students with a disa
+h11 BAD How many enrolments never clicked on any VLE material?
+h12 ERR What is the average total number of clicks per enrolment for
+h13 BAD How many enrolments that unregistered had submitted at least
+h14 BAD How many female enrolments aged 0-35 are there for each fina
+h15 ERR What is the average TMA score of Distinction students in mod
+h16 BAD What is the earliest registration day in each module?
+h17 ERR Which module has the highest withdrawal rate?
+h18 ERR How many distinct students in module FFF, presentation 2013J
+h19 ERR How many students have an Exam score recorded in module CCC,
+h20 ERR What percentage of enrolments with a disability ended in Wit
+
+## holdout · ddl · coder15b_base
+
+- Soru: 20
+- Execution accuracy (katı): 10.0%
+- Execution accuracy (ek kolon toleranslı, post-hoc): 10.0%
+- Çalışan sorgu oranı: 50.0%
+- Uydurma tablo/kolon oranı: 50.0%
+- Ortalama deneme: 1.00
+- Lint uyarısı alan soru: 0
+- Gereksiz netleştirme sorusu: 0/20
+
+| Kırılım | n | EX |
+|---|---|---|
+| zorluk: easy | 3 | 33.3% |
+| zorluk: hard | 8 | 0.0% |
+| zorluk: medium | 9 | 11.1% |
+| join sayısı: 0 | 13 | 15.4% |
+| join sayısı: 1 | 4 | 0.0% |
+| join sayısı: 2 | 3 | 0.0% |
+| etiket: composite | 7 | 0.0% |
+| etiket: value | 7 | 14.3% |
+local calls: 20, mean 1.39 s/call
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1354.60it/s]
+h01 OK  How many enrolments are by students aged 55 or over?
+h02 OK  How many enrolments are by students with no formal qualifica
+h03 BAD How many computer-marked assessments (CMA) are there?
+h04 OK  How many enrolments from Wales ended in Fail?
+h05 BAD Which VLE activity type has the most materials?
+h06 OK  How many oucontent materials does each module have?
+h07 OK  How many enrolments are in the 90-100% IMD band?
+h08 BAD What is the average score of CMA submissions for each module
+h09 OK  How many enrolments are by students whose highest education 
+h10 OK  What is the average assessment score of students with a disa
+h11 ERR How many enrolments never clicked on any VLE material?
+h12 BAD What is the average total number of clicks per enrolment for
+h13 BAD How many enrolments that unregistered had submitted at least
+h14 OK  How many female enrolments aged 0-35 are there for each fina
+h15 BAD What is the average TMA score of Distinction students in mod
+h16 BAD What is the earliest registration day in each module?
+h17 BAD Which module has the highest withdrawal rate?
+h18 ERR How many distinct students in module FFF, presentation 2013J
+h19 OK  How many students have an Exam score recorded in module CCC,
+h20 OK  What percentage of enrolments with a disability ended in Wit
+
+## holdout · ddl · coder15b_lora
+
+- Soru: 20
+- Execution accuracy (katı): 50.0%
+- Execution accuracy (ek kolon toleranslı, post-hoc): 50.0%
+- Çalışan sorgu oranı: 90.0%
+- Uydurma tablo/kolon oranı: 10.0%
+- Ortalama deneme: 1.00
+- Lint uyarısı alan soru: 0
+- Gereksiz netleştirme sorusu: 0/20
+
+| Kırılım | n | EX |
+|---|---|---|
+| zorluk: easy | 3 | 66.7% |
+| zorluk: hard | 8 | 25.0% |
+| zorluk: medium | 9 | 66.7% |
+| join sayısı: 0 | 13 | 61.5% |
+| join sayısı: 1 | 4 | 25.0% |
+| join sayısı: 2 | 3 | 33.3% |
+| etiket: composite | 7 | 28.6% |
+| etiket: value | 7 | 85.7% |
+local calls: 20, mean 1.56 s/call
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 1413, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1409, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1455, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1404, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1164, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1108, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1074, in connect
+    self.sock = self._create_connection(
+                ~~~~~~~~~~~~~~~~~~~~~~~^
+        (self.host,self.port), self.timeout, self.source_address)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 887, in create_connection
+    raise exceptions[0]
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 872, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 61] Connection refused
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/seto/Desktop/Sertan/Sertan_Safak_CV/İş-CV/Projeler/oulad-sql-lora/eval_local.py", line 45, in <module>
+    evaluate.main()
+    ~~~~~~~~~~~~~^^
+  File "/Users/seto/Desktop/Sertan/Sertan_Safak_CV/İş-CV/Projeler/oulad-sql-lora/evaluate.py", line 78, in main
+    out = agent.answer(con, q["question"], llm, system, c.get("retries", 0), cols)
+  File "/Users/seto/Desktop/Sertan/Sertan_Safak_CV/İş-CV/Projeler/oulad-sql-lora/agent.py", line 123, in answer
+    text = llm(system, f"Question: {question}")
+  File "/Users/seto/Desktop/Sertan/Sertan_Safak_CV/İş-CV/Projeler/oulad-sql-lora/eval_local.py", line 40, in timed
+    t0 = time.time(); out = base(system, prompt)
+                            ~~~~^^^^^^^^^^^^^^^^
+  File "/Users/seto/Desktop/Sertan/Sertan_Safak_CV/İş-CV/Projeler/oulad-sql-lora/eval_local.py", line 27, in llm
+    return json.loads(urllib.request.urlopen(req, timeout=600).read())["message"]["content"]
+                      ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 489, in open
+    response = self._open(req, data)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 1442, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 1416, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 61] Connection refused>
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1401.01it/s]
+h01 OK  How many enrolments are by students aged 55 or over?
+h02 OK  How many enrolments are by students with no formal qualifica
+h03 OK  How many computer-marked assessments (CMA) are there?
+h04 BAD How many enrolments from Wales ended in Fail?
+h05 OK  Which VLE activity type has the most materials?
+h06 BAD How many oucontent materials does each module have?
+h07 BAD How many enrolments are in the 90-100% IMD band?
+h08 BAD What is the average score of CMA submissions for each module
+h09 BAD How many enrolments are by students whose highest education 
+h10 ERR What is the average assessment score of students with a disa
+h11 BAD How many enrolments never clicked on any VLE material?
+h12 ERR What is the average total number of clicks per enrolment for
+h13 BAD How many enrolments that unregistered had submitted at least
+h14 BAD How many female enrolments aged 0-35 are there for each fina
+h15 BAD What is the average TMA score of Distinction students in mod
+h16 BAD What is the earliest registration day in each module?
+h17 ERR Which module has the highest withdrawal rate?
+h18 ERR How many distinct students in module FFF, presentation 2013J
+h19 ERR How many students have an Exam score recorded in module CCC,
+h20 ERR What percentage of enrolments with a disability ended in Wit
+
+## holdout · dict · coder15b_base
+
+- Soru: 20
+- Execution accuracy (katı): 20.0%
+- Execution accuracy (ek kolon toleranslı, post-hoc): 20.0%
+- Çalışan sorgu oranı: 70.0%
+- Uydurma tablo/kolon oranı: 30.0%
+- Ortalama deneme: 1.00
+- Lint uyarısı alan soru: 0
+- Gereksiz netleştirme sorusu: 0/20
+
+| Kırılım | n | EX |
+|---|---|---|
+| zorluk: easy | 3 | 100.0% |
+| zorluk: hard | 8 | 0.0% |
+| zorluk: medium | 9 | 11.1% |
+| join sayısı: 0 | 13 | 30.8% |
+| join sayısı: 1 | 4 | 0.0% |
+| join sayısı: 2 | 3 | 0.0% |
+| etiket: composite | 7 | 0.0% |
+| etiket: value | 7 | 42.9% |
+local calls: 20, mean 3.95 s/call
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1477.04it/s]
+h01 BAD How many enrolments are by students aged 55 or over?
+h02 OK  How many enrolments are by students with no formal qualifica
+h03 BAD How many computer-marked assessments (CMA) are there?
+h04 OK  How many enrolments from Wales ended in Fail?
+h05 ERR Which VLE activity type has the most materials?
+h06 OK  How many oucontent materials does each module have?
+h07 BAD How many enrolments are in the 90-100% IMD band?
+h08 BAD What is the average score of CMA submissions for each module
+h09 BAD How many enrolments are by students whose highest education 
+h10 OK  What is the average assessment score of students with a disa
+h11 BAD How many enrolments never clicked on any VLE material?
+h12 BAD What is the average total number of clicks per enrolment for
+h13 BAD How many enrolments that unregistered had submitted at least
+h14 OK  How many female enrolments aged 0-35 are there for each fina
+h15 BAD What is the average TMA score of Distinction students in mod
+h16 OK  What is the earliest registration day in each module?
+h17 BAD Which module has the highest withdrawal rate?
+h18 ERR How many distinct students in module FFF, presentation 2013J
+h19 ERR How many students have an Exam score recorded in module CCC,
+h20 OK  What percentage of enrolments with a disability ended in Wit
+
+## holdout · dict · coder15b_lora
+
+- Soru: 20
+- Execution accuracy (katı): 35.0%
+- Execution accuracy (ek kolon toleranslı, post-hoc): 35.0%
+- Çalışan sorgu oranı: 85.0%
+- Uydurma tablo/kolon oranı: 10.0%
+- Ortalama deneme: 1.00
+- Lint uyarısı alan soru: 0
+- Gereksiz netleştirme sorusu: 0/20
+
+| Kırılım | n | EX |
+|---|---|---|
+| zorluk: easy | 3 | 33.3% |
+| zorluk: hard | 8 | 12.5% |
+| zorluk: medium | 9 | 55.6% |
+| join sayısı: 0 | 13 | 46.2% |
+| join sayısı: 1 | 4 | 0.0% |
+| join sayısı: 2 | 3 | 33.3% |
+| etiket: composite | 7 | 14.3% |
+| etiket: value | 7 | 42.9% |
+local calls: 20, mean 4.15 s/call
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 1413, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1409, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1455, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1404, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1164, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1108, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 1074, in connect
+    self.sock = self._create_connection(
+                ~~~~~~~~~~~~~~~~~~~~~~~^
+        (self.host,self.port), self.timeout, self.source_address)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 887, in create_connection
+    raise exceptions[0]
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 872, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 61] Connection refused
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/seto/Desktop/Sertan/Sertan_Safak_CV/İş-CV/Projeler/oulad-sql-lora/eval_local.py", line 45, in <module>
+    evaluate.main()
+    ~~~~~~~~~~~~~^^
+  File "/Users/seto/Desktop/Sertan/Sertan_Safak_CV/İş-CV/Projeler/oulad-sql-lora/evaluate.py", line 78, in main
+    out = agent.answer(con, q["question"], llm, system, c.get("retries", 0), cols)
+  File "/Users/seto/Desktop/Sertan/Sertan_Safak_CV/İş-CV/Projeler/oulad-sql-lora/agent.py", line 123, in answer
+    text = llm(system, f"Question: {question}")
+  File "/Users/seto/Desktop/Sertan/Sertan_Safak_CV/İş-CV/Projeler/oulad-sql-lora/eval_local.py", line 40, in timed
+    t0 = time.time(); out = base(system, prompt)
+                            ~~~~^^^^^^^^^^^^^^^^
+  File "/Users/seto/Desktop/Sertan/Sertan_Safak_CV/İş-CV/Projeler/oulad-sql-lora/eval_local.py", line 27, in llm
+    return json.loads(urllib.request.urlopen(req, timeout=600).read())["message"]["content"]
+                      ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 489, in open
+    response = self._open(req, data)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 1442, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 1416, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 61] Connection refused>
+ALL_DONE

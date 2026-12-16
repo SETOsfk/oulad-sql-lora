@@ -1,0 +1,9 @@
+{
+ "kept": 1136,
+ "dropped": {
+  "same_sql_as_eval": 2,
+  "question_too_close": 13,
+  "sql_error": 0,
+  "empty_result": 279
+ }
+}

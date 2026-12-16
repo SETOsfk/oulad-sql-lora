@@ -1,0 +1,253 @@
+q01 OK  How many distinct students appear in the dataset?
+q02 ERR How many course presentations are there?
+q03 BAD How many enrolments ended with a Distinction?
+q04 BAD How many enrolments belong to female students?
+q05 OK  What are the distinct assessment types?
+q06 OK  What is the average length of a course presentation in days?
+q07 BAD How many enrolments are there in each region, from most to f
+q08 BAD How many enrolments are by students with a disability?
+q09 BAD Which age band has the most enrolments?
+q10 OK  What is the average assessment score across all submissions?
+q11 BAD How many VLE materials are forums?
+q12 OK  What is the largest number of clicks recorded for one studen
+q13 OK  How many enrolments have no IMD band recorded?
+q14 BAD How many enrolments are by students who attempted the module
+q15 OK  How many Exam assessments exist?
+q16 BAD How many enrolments does each module have, from most to fewe
+q17 OK  What is the pass rate (Pass or Distinction, in percent, one 
+q18 BAD What is the withdrawal rate (percent, one decimal) for each 
+q19 OK  What is the average number of studied credits for each level
+q20 OK  How many enrolments unregistered, per module?
+q21 ERR What is the average score on TMA assessments?
+q22 OK  What is the average Exam score for each module?
+q23 BAD Which course presentation has the most assessments?
+q24 BAD How many submissions were handed in after the assessment due
+q25 OK  How many distinct students submitted at least one assessment
+q26 ERR Which five VLE activity types received the most clicks in to
+q27 ERR How many banked submissions are there per module?
+q28 BAD How many Withdrawn enrolments have a postgraduate qualificat
+q29 BAD How many enrolments are in the 10-20% IMD band?
+q30 BAD How many distinct students ever withdrew?
+q31 BAD How many enrolments registered after the course had already 
+q32 OK  What is the average registration day for each final result?
+q33 OK  How many enrolments are there for each combination of age ba
+q34 BAD Which three regions with at least 1000 enrolments have the h
+q35 BAD Which module has the highest average number of studied credi
+q36 BAD Which course presentations have no CMA assessment?
+q37 BAD How many quiz materials does each module have?
+q38 BAD How many enrolments by students with a disability ended with
+q39 BAD What is the average assessment score for each final result?
+q40 OK  What is the average total number of clicks per student in mo
+q41 BAD How many withdrawn enrolments never submitted any assessment
+q42 BAD What is the pass rate (Pass or Distinction, percent, one dec
+q43 ERR Who are the five students with the most total clicks in modu
+q44 BAD What is the average TMA score for each module among students
+q45 BAD How many distinct students used forum materials in module DD
+q46 BAD In presentation 2014J, what is the average total number of c
+q47 ERR How many distinct students scored 90 or more in an Exam?
+q48 BAD For each module, what percentage of enrolments unregistered 
+q49 BAD Which modules have a higher average CMA score than TMA score
+q50 BAD How many enrolments belong to students who enrolled in more 
+q51 OK  How many distinct students ever scored exactly 100 on an ass
+q52 BAD Which modules have more than 1000 withdrawn enrolments?
+q53 OK  What is the late-submission rate (percent, one decimal) for 
+q54 ERR In presentation 2014J, which VLE activity type had the most 
+q55 OK  What is the pass rate (Pass or Distinction, percent, one dec
+q56 BAD How many enrolments failed the Exam (score below 40) but sti
+q57 BAD In module BBB, presentation 2013J, how many students submitt
+q58 OK  What is the total number of clicks recorded in the dataset?
+q59 BAD How many enrolments did each presentation of module DDD have
+q60 ERR For each module, which individual assessment (by id_assessme
+
+## dev · ddl · qwen3-8b
+
+- Soru: 60
+- Execution accuracy (katı): 31.7%
+- Execution accuracy (ek kolon toleranslı, post-hoc): 36.7%
+- Çalışan sorgu oranı: 86.7%
+- Uydurma tablo/kolon oranı: 10.0%
+- Ortalama deneme: 1.00
+- Lint uyarısı alan soru: 0
+- Gereksiz netleştirme sorusu: 0/60
+
+| Kırılım | n | EX |
+|---|---|---|
+| zorluk: easy | 16 | 50.0% |
+| zorluk: hard | 20 | 20.0% |
+| zorluk: medium | 24 | 29.2% |
+| join sayısı: 0 | 41 | 36.6% |
+| join sayısı: 1 | 14 | 28.6% |
+| join sayısı: 2 | 5 | 0.0% |
+| etiket: 3table_composite | 3 | 0.0% |
+| etiket: distinct_id | 3 | 33.3% |
+local calls: 60, mean 6.15 s/call
+q01 OK  How many distinct students appear in the dataset?
+q02 ERR How many course presentations are there?
+q03 BAD How many enrolments ended with a Distinction?
+q04 BAD How many enrolments belong to female students?
+q05 OK  What are the distinct assessment types?
+q06 OK  What is the average length of a course presentation in days?
+q07 ERR How many enrolments are there in each region, from most to f
+q08 BAD How many enrolments are by students with a disability?
+q09 BAD Which age band has the most enrolments?
+q10 OK  What is the average assessment score across all submissions?
+q11 OK  How many VLE materials are forums?
+q12 OK  What is the largest number of clicks recorded for one studen
+q13 OK  How many enrolments have no IMD band recorded?
+q14 BAD How many enrolments are by students who attempted the module
+q15 OK  How many Exam assessments exist?
+q16 BAD How many enrolments does each module have, from most to fewe
+q17 BAD What is the pass rate (Pass or Distinction, in percent, one 
+q18 BAD What is the withdrawal rate (percent, one decimal) for each 
+q19 OK  What is the average number of studied credits for each level
+q20 BAD How many enrolments unregistered, per module?
+q21 OK  What is the average score on TMA assessments?
+q22 OK  What is the average Exam score for each module?
+q23 BAD Which course presentation has the most assessments?
+q24 OK  How many submissions were handed in after the assessment due
+q25 OK  How many distinct students submitted at least one assessment
+q26 BAD Which five VLE activity types received the most clicks in to
+q27 BAD How many banked submissions are there per module?
+q28 BAD How many Withdrawn enrolments have a postgraduate qualificat
+q29 BAD How many enrolments are in the 10-20% IMD band?
+q30 BAD How many distinct students ever withdrew?
+q31 BAD How many enrolments registered after the course had already 
+q32 OK  What is the average registration day for each final result?
+q33 ERR How many enrolments are there for each combination of age ba
+q34 BAD Which three regions with at least 1000 enrolments have the h
+q35 BAD Which module has the highest average number of studied credi
+q36 BAD Which course presentations have no CMA assessment?
+q37 BAD How many quiz materials does each module have?
+q38 BAD How many enrolments by students with a disability ended with
+q39 OK  What is the average assessment score for each final result?
+q40 ERR What is the average total number of clicks per student in mo
+q41 ERR How many withdrawn enrolments never submitted any assessment
+q42 BAD What is the pass rate (Pass or Distinction, percent, one dec
+q43 BAD Who are the five students with the most total clicks in modu
+q44 OK  What is the average TMA score for each module among students
+q45 OK  How many distinct students used forum materials in module DD
+q46 BAD In presentation 2014J, what is the average total number of c
+q47 OK  How many distinct students scored 90 or more in an Exam?
+q48 BAD For each module, what percentage of enrolments unregistered 
+q49 BAD Which modules have a higher average CMA score than TMA score
+q50 BAD How many enrolments belong to students who enrolled in more 
+q51 OK  How many distinct students ever scored exactly 100 on an ass
+q52 BAD Which modules have more than 1000 withdrawn enrolments?
+q53 OK  What is the late-submission rate (percent, one decimal) for 
+q54 BAD In presentation 2014J, which VLE activity type had the most 
+q55 OK  What is the pass rate (Pass or Distinction, percent, one dec
+q56 OK  How many enrolments failed the Exam (score below 40) but sti
+q57 ERR In module BBB, presentation 2013J, how many students submitt
+q58 OK  What is the total number of clicks recorded in the dataset?
+q59 BAD How many enrolments did each presentation of module DDD have
+q60 BAD For each module, which individual assessment (by id_assessme
+
+## dev · dict · qwen3-8b
+
+- Soru: 60
+- Execution accuracy (katı): 38.3%
+- Execution accuracy (ek kolon toleranslı, post-hoc): 50.0%
+- Çalışan sorgu oranı: 90.0%
+- Uydurma tablo/kolon oranı: 5.0%
+- Ortalama deneme: 1.00
+- Lint uyarısı alan soru: 0
+- Gereksiz netleştirme sorusu: 0/60
+
+| Kırılım | n | EX |
+|---|---|---|
+| zorluk: easy | 16 | 56.2% |
+| zorluk: hard | 20 | 40.0% |
+| zorluk: medium | 24 | 25.0% |
+| join sayısı: 0 | 41 | 29.3% |
+| join sayısı: 1 | 14 | 57.1% |
+| join sayısı: 2 | 5 | 60.0% |
+| etiket: 3table_composite | 3 | 100.0% |
+| etiket: distinct_id | 3 | 33.3% |
+local calls: 60, mean 7.81 s/call
+h01 BAD How many enrolments are by students aged 55 or over?
+h02 BAD How many enrolments are by students with no formal qualifica
+h03 OK  How many computer-marked assessments (CMA) are there?
+h04 BAD How many enrolments from Wales ended in Fail?
+h05 ERR Which VLE activity type has the most materials?
+h06 BAD How many oucontent materials does each module have?
+h07 BAD How many enrolments are in the 90-100% IMD band?
+h08 OK  What is the average score of CMA submissions for each module
+h09 BAD How many enrolments are by students whose highest education 
+h10 BAD What is the average assessment score of students with a disa
+h11 BAD How many enrolments never clicked on any VLE material?
+h12 BAD What is the average total number of clicks per enrolment for
+h13 ERR How many enrolments that unregistered had submitted at least
+h14 BAD How many female enrolments aged 0-35 are there for each fina
+h15 BAD What is the average TMA score of Distinction students in mod
+h16 OK  What is the earliest registration day in each module?
+h17 BAD Which module has the highest withdrawal rate?
+h18 OK  How many distinct students in module FFF, presentation 2013J
+h19 OK  How many students have an Exam score recorded in module CCC,
+h20 BAD What percentage of enrolments with a disability ended in Wit
+
+## holdout · ddl · qwen3-8b
+
+- Soru: 20
+- Execution accuracy (katı): 25.0%
+- Execution accuracy (ek kolon toleranslı, post-hoc): 30.0%
+- Çalışan sorgu oranı: 90.0%
+- Uydurma tablo/kolon oranı: 5.0%
+- Ortalama deneme: 1.00
+- Lint uyarısı alan soru: 0
+- Gereksiz netleştirme sorusu: 0/20
+
+| Kırılım | n | EX |
+|---|---|---|
+| zorluk: easy | 3 | 33.3% |
+| zorluk: hard | 8 | 25.0% |
+| zorluk: medium | 9 | 22.2% |
+| join sayısı: 0 | 13 | 15.4% |
+| join sayısı: 1 | 4 | 75.0% |
+| join sayısı: 2 | 3 | 0.0% |
+| etiket: composite | 7 | 28.6% |
+| etiket: value | 7 | 14.3% |
+local calls: 20, mean 5.99 s/call
+h01 BAD How many enrolments are by students aged 55 or over?
+h02 BAD How many enrolments are by students with no formal qualifica
+h03 OK  How many computer-marked assessments (CMA) are there?
+h04 BAD How many enrolments from Wales ended in Fail?
+h05 BAD Which VLE activity type has the most materials?
+h06 BAD How many oucontent materials does each module have?
+h07 BAD How many enrolments are in the 90-100% IMD band?
+h08 OK  What is the average score of CMA submissions for each module
+h09 BAD How many enrolments are by students whose highest education 
+h10 BAD What is the average assessment score of students with a disa
+h11 BAD How many enrolments never clicked on any VLE material?
+h12 ERR What is the average total number of clicks per enrolment for
+h13 ERR How many enrolments that unregistered had submitted at least
+h14 BAD How many female enrolments aged 0-35 are there for each fina
+h15 BAD What is the average TMA score of Distinction students in mod
+h16 BAD What is the earliest registration day in each module?
+h17 BAD Which module has the highest withdrawal rate?
+h18 OK  How many distinct students in module FFF, presentation 2013J
+h19 OK  How many students have an Exam score recorded in module CCC,
+h20 OK  What percentage of enrolments with a disability ended in Wit
+
+## holdout · dict · qwen3-8b
+
+- Soru: 20
+- Execution accuracy (katı): 25.0%
+- Execution accuracy (ek kolon toleranslı, post-hoc): 30.0%
+- Çalışan sorgu oranı: 90.0%
+- Uydurma tablo/kolon oranı: 10.0%
+- Ortalama deneme: 1.00
+- Lint uyarısı alan soru: 0
+- Gereksiz netleştirme sorusu: 0/20
+
+| Kırılım | n | EX |
+|---|---|---|
+| zorluk: easy | 3 | 33.3% |
+| zorluk: hard | 8 | 25.0% |
+| zorluk: medium | 9 | 22.2% |
+| join sayısı: 0 | 13 | 15.4% |
+| join sayısı: 1 | 4 | 75.0% |
+| join sayısı: 2 | 3 | 0.0% |
+| etiket: composite | 7 | 28.6% |
+| etiket: value | 7 | 14.3% |
+local calls: 20, mean 6.59 s/call
+ALL_DONE
